@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Culler</string>
+    <string name="previous_photo">Previous photo</string>
+    <string name="next_photo">Next photo</string>
+    <string name="ready_to_cull">Ready to cull</string>
+    <string name="action_button_description">Action button</string>
+    <string name="photo_thumbnail_description">Photo thumbnail</string>
+    <string name="reject_photo_description">Reject photo</string>
+    <string name="no_folder_selected">No folder was selected.</string>
+</resources>
